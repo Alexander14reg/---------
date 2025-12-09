@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Мое портфолио, как фронтенд-разработчика</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Навигация header -->
+    <header class="header">
+      <div class="container">
+        <nav>
+          <h1 class="logo">Игнатьев Александр Вячеславович</h1>
+          <ul class="nav-links">
+            <li><a href="#home">Главная</a></li>
+            <li><a href="#about">Обо мне</a></li>
+            <li><a href="#skills">Навыки</a></li>
+            <li><a href="#portfolio">Мои работы</a></li>
+            <li><a href="#contact">Контакты</a></li>
+          </ul>
+          <div class="menu-btn">
+            <i class="fas fa-bars"></i>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section Parallax -->
+    <section class="hero parallax-section" id="home">
+      <div class="hero-bg">
+        <div class="parallax-bg" data-depth="0.2"></div>
+      </div>
+      <div class="container">
+        <div class="hero-content">
+          <h1 class="fade-in">Создаю веб-приложения</h1>
+          <p class="fade-in delay-1">
+            Фронтенд-разработчик с фокусом на создании захватывающих
+            пользовательских интерфейсов с параллакс-эффектами и современной
+            анимацией
+          </p>
+        </div>
+        <div class="hero-buttons">
+          <a href="#portfolio" class="btn fade-in delay-2"
+            ><i class="fas fa-gem"></i> Посмотреть работы</a
+          >
+          <a href="#contact" class="btn btn-outline fade-in delay-3"
+            ><i class="fas fa-paper-plane"></i> Связаться</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about parallax-section" id="about">
+      <div class="about-bg">
+        <div class="parallax-bg" data-depth="0.4"></div>
+      </div>
+      <div class="container">
+        <div class="parallax-content">
+          <div class="section-title fade-in">
+            <h2>Обо мне</h2>
+          </div>
+          <div class="about-content">
+            <div class="about-text fade-in delay-1">
+              <h3>Привет! Меня зовут Александр</h3>
+              <p>Я специализируюсь на создании современных веб-приложений.</p>
+              <p>
+                Я постоянно изучаю новые технологии и подходы веб-разработки и
+                предлагать инновационные решения.
+              </p>
+            </div>
+            <div class="about-image fade-in delay-2">
+              <img src="img/imageHeader.jpg" alt="Фото разработчика" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+
+    <section class="skills parallax-section" id="skills">
+      <div class="skills-bg">
+        <div class="parallax-bg" data-depth="0.3"></div>
+      </div>
+      <div class="container">
+        <div class="parallax-content">
+          <div class="section-title fade-in">
+            <h2>Мои навыки</h2>
+          </div>
+          <div class="skills-container">
+            <div class="skill-item fade-in">
+              <div class="skill-icon">
+                <i class="fas fa-code"></i>
+              </div>
+              <h3>Параллакс разработка</h3>
+              <p>
+                Создание веб-сайтов с параллакс-эффектами, плавной анимацией и
+                интерактивными элементами
+              </p>
+            </div>
+            <div class="skill-item fade-in delay-2">
+              <div class="skill-icon">
+                <i class="fas fa-mobile-alt"></i>
+              </div>
+              <h3>Адаптивный дизайн</h3>
+              <p>
+                Создание сайтов, которые идеально выглядят на любом устройстве с
+                сохранением параллакс-эффектов
+              </p>
+            </div>
+            <div class="skill-item fade-in delay-3">
+              <div class="skill-icon">
+                <i class="fas fa-rocket"></i>
+              </div>
+              <h3>Оптимизация производительности</h3>
+              <p>
+                Оптимизация анимаций и эффектов для максимальной
+                производительности даже на мобильных устройствах
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio parallax-section" id="portfolio">
+      <div class="portfolio-bg">
+        <div class="parallax-bg" data-depth="0.5"></div>
+      </div>
+      <div class="container">
+        <div class="parallax-content">
+          <div class="section-title fade-in">
+            <h2>Мои работы</h2>
+          </div>
+          <div class="project">
+            <div class="website-preview">
+              <div class="website-container">
+                <iframe
+                  src="https://yktvolt.ru"
+                  frameborder="0"
+                  class="website-iframe"
+                ></iframe>
+              </div>
+            </div>
+            <div class="project-info fade-in delay-1">
+              <h3>Сайт визитка электрика</h3>
+              <p>Веб-сайт для оказания услуг в сфере установки электричества</p>
+              <div class="tech-stack">
+                <span class="tech-item">HTML</span>
+                <span class="tech-item">CSS</span>
+                <span class="tech-item">JavaScript</span>
+              </div>
+            </div>
+          </div>
+          <div class="project">
+            <div class="website-preview">
+              <div class="website-container">
+                <iframe
+                  src="Дотуреле/globalindex.html"
+                  frameborder="0"
+                  class="website-iframe"
+                ></iframe>
+              </div>
+            </div>
+            <div class="project-info fade-in delay-1">
+              <h3>Doturele - Аренда домов для отдыха на природе в Якутске</h3>
+              <p>Аренда уютных домов для отдыха на природе в Якутске</p>
+              <div class="tech-stack">
+                <span class="tech-item">HTML</span>
+                <span class="tech-item">CSS</span>
+                <span class="tech-item">JavaScript</span>
+              </div>
+            </div>
+          </div>
+          <div class="project">
+            <div class="website-preview">
+              <div class="website-container">
+                <iframe
+                  src="AutoYak/index.html"
+                  frameborder="0"
+                  class="website-iframe"
+                ></iframe>
+              </div>
+            </div>
+            <div class="project-info fade-in delay-1">
+              <h3>Профессиональный техосмотр транспортных средств</h3>
+              <p>Комплексные услуги для вашего автомобиля: технический осмотр легковых,
+          грузовых авто и автобусов.</p>
+              <div class="tech-stack">
+                <span class="tech-item">HTML</span>
+                <span class="tech-item">CSS</span>
+                <span class="tech-item">JavaScript</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact parallax-section" id="contact">
+      <div class="contact-bg">
+        <div class="parallax-bg" data-depth="0.4"></div>
+      </div>
+      <div class="container">
+        <div class="parallax-content">
+          <div class="section-title fade-in">
+            <h2>Свяжитесь со мной</h2>
+          </div>
+          <div class="contact-container">
+            <div class="contact-info fade-in">
+              <h3>Давайте создадим что-то удивительное вместе</h3>
+              <p>
+                Я всегда открыт для обсуждения новых проектов и творческих идей.
+                Свяжитесь со мной любым удобным способом.
+              </p>
+              <ul class="contact-details">
+                <li><i class="fas fa-map-marker-alt"></i> Якутск, Россия</li>
+                <li><i class="fas fa-phone"></i> +7 (965) 994-24-52</li>
+                <li><i class="fas fa-envelope"></i> aignatev1@mail.ru</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <h1 class="logo">Portfoilio Игнатьев Александр</h1>
+          <p>Создаю цифровые впечатления, которые вдохновляют и вовлекают</p>
+          
+        </div>
+        <div class="copyright">
+          <p>&copy; 2025 Все права защищены</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="AppParallax.js"></script>
+  </body>
+</html>

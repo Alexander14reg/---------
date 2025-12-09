@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>АвтоЯк - Шиномонтаж</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --secondary: #e74c3c;
+            --accent: #3498db;
+            --light: #ecf0f1;
+            --dark: #2c3e50;
+            --text: #333;
+            --bg: #f9f9f9;
+            --card-bg: #fff;
+            --shadow: 0 4px 6px rgba(0,0,0,0.1);
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, var(--primary) 0%, #1a2530 100%);
+            color: white;
+            padding: 1rem 2rem;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        header.sticky {
+            padding: 0.5rem 2rem;
+            background: rgba(44, 62, 80, 0.95);
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-size: 2rem;
+            font-weight: 700;
+            color: white;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-auto {
+            color: white;
+        }
+
+        .logo-yak {
+            color: var(--secondary);
+        }
+
+        .logo i {
+            margin-right: 10px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 1.5rem;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: var(--transition);
+            padding: 0.5rem 0;
+            position: relative;
+        }
+
+        nav ul li a:hover {
+            color: var(--secondary);
+        }
+
+        nav ul li a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--secondary);
+            transition: var(--transition);
+        }
+
+        nav ul li a:hover::after {
+            width: 100%;
+        }
+
+        .mobile-menu {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1554744707-84a8d98c9ec1?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80') no-repeat center center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at center, transparent 0%, rgba(0,0,0,0.8) 100%);
+        }
+
+        .hero-content {
+            max-width: 800px;
+            padding: 0 2rem;
+            z-index: 2;
+            animation: fadeInUp 1.5s ease;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--secondary) 0%, #c0392b 100%);
+            color: white;
+            padding: 0.8rem 2rem;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(231, 76, 60, 0.3);
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(231, 76, 60, 0.4);
+        }
+
+        /* Tire Services Section */
+        .section {
+            padding: 5rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background-color: var(--secondary);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-card {
+            background-color: var(--card-bg);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            position: relative;
+            transform: translateY(50px);
+            opacity: 0;
+        }
+
+        .service-card.animated {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+
+        .service-img {
+            height: 200px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .service-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .service-card:hover .service-img img {
+            transform: scale(1.1);
+        }
+
+        .service-badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: var(--secondary);
+            color: white;
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+
+        .service-content {
+            padding: 1.5rem;
+        }
+
+        .service-content h3 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .service-content ul {
+            list-style: none;
+            margin: 1rem 0;
+        }
+
+        .service-content ul li {
+            margin-bottom: 0.5rem;
+            position: relative;
+            padding-left: 1.5rem;
+        }
+
+        .service-content ul li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--secondary);
+            font-weight: bold;
+        }
+
+        .price {
+            font-weight: bold;
+            color: var(--secondary);
+            font-size: 1.2rem;
+            margin: 1rem 0;
+        }
+
+        /* Tire Brands Section */
+        .brands {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .brands::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+            animation: pulse 10s infinite linear;
+        }
+
+        @keyframes pulse {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .brands-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 2rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .brand-logo {
+            background-color: white;
+            border-radius: 10px;
+            padding: 1.5rem;
+            height: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+            box-shadow: var(--shadow);
+        }
+
+        .brand-logo:hover {
+            transform: scale(1.1);
+        }
+
+        .brand-logo img {
+            max-width: 100%;
+            max-height: 60px;
+            filter: grayscale(100%);
+            transition: var(--transition);
+        }
+
+        .brand-logo:hover img {
+            filter: grayscale(0%);
+        }
+
+        /* Additional Services Section */
+        .additional-services {
+            background-color: var(--primary);
+            color: white;
+        }
+
+        .additional-services .section-title h2 {
+            color: white;
+        }
+
+        .additional-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .additional-card {
+            background-color: rgba(255,255,255,0.1);
+            border-radius: 15px;
+            padding: 2rem;
+            text-align: center;
+            transition: var(--transition);
+            transform: scale(0.9);
+            opacity: 0;
+        }
+
+        .additional-card.animated {
+            transform: scale(1);
+            opacity: 1;
+        }
+
+        .additional-card:hover {
+            background-color: rgba(255,255,255,0.15);
+            transform: translateY(-10px);
+        }
+
+        .additional-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--accent) 0%, #2980b9 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            color: white;
+            font-size: 2rem;
+            box-shadow: 0 5px 15px rgba(52, 152, 219, 0.3);
+        }
+
+        .additional-card h3 {
+            margin-bottom: 1rem;
+        }
+
+        /* CTA Section */
+        .cta {
+            background: linear-gradient(135deg, var(--secondary) 0%, #c0392b 100%);
+            color: white;
+            text-align: center;
+            padding: 5rem 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80') no-repeat center center/cover;
+            opacity: 0.1;
+        }
+
+        .cta-content {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .cta h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .cta p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+
+        .cta .btn {
+            background: white;
+            color: var(--secondary);
+        }
+
+        .cta .btn:hover {
+            background: var(--primary);
+            color: white;
+        }
+
+        /* Footer */
+        footer {
+            background: linear-gradient(135deg, var(--dark) 0%, #1a2530 100%);
+            color: white;
+            padding: 4rem 2rem 2rem;
+        }
+
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .footer-section h3 {
+            margin-bottom: 1.5rem;
+            position: relative;
+            padding-bottom: 10px;
+            font-size: 1.5rem;
+        }
+
+        .footer-section h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50px;
+            height: 2px;
+            background-color: var(--secondary);
+        }
+
+        .contact-info {
+            list-style: none;
+        }
+
+        .contact-info li {
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+        }
+
+        .contact-info i {
+            margin-right: 10px;
+            color: var(--secondary);
+            width: 20px;
+            text-align: center;
+            font-size: 1.2rem;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .social-links a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 50px;
+            height: 50px;
+            background-color: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            color: white;
+            transition: var(--transition);
+            font-size: 1.5rem;
+        }
+
+        .social-links a:hover {
+            background-color: var(--secondary);
+            transform: translateY(-5px);
+        }
+
+        .copyright {
+            text-align: center;
+            margin-top: 3rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .mobile-menu {
+                display: block;
+            }
+
+            nav ul {
+                position: fixed;
+                top: 70px;
+                left: -100%;
+                width: 100%;
+                height: calc(100vh - 70px);
+                background-color: var(--primary);
+                flex-direction: column;
+                align-items: center;
+                padding-top: 2rem;
+                transition: var(--transition);
+            }
+
+            nav ul.active {
+                left: 0;
+            }
+
+            nav ul li {
+                margin: 1rem 0;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .section {
+                padding: 3rem 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <div class="header-container">
+            <a href="index.html" class="logo"><i class="fas fa-tools"></i> <span class="logo-auto">Авто</span><span class="logo-yak">Як</span> <span style="font-size: 0.8rem; margin-left: 5px;">Шиномонтаж</span></a>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Техосмотр</a></li>
+                    <li><a href="insurance.html">Страхование</a></li>
+                    <li><a href="tire-service.html" class="active">Шиномонтаж</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Профессиональный шиномонтаж</h1>
+            <p>Качественные услуги по шиномонтажу, балансировке и сезонной смене покрышек для всех типов транспортных средств.</p>
+            <a href="#services" class="btn">Наши услуги</a>
+        </div>
+    </section>
+
+    <!-- Tire Services Section -->
+    <section class="section" id="services">
+        <div class="section-title">
+            <h2>Услуги шиномонтажа</h2>
+            <p>Полный спектр услуг для ваших шин</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-img">
+                    <img src="https://images.unsplash.com/photo-1603712610496-5362a0e7c8d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80" alt="Сезонная смена шин">
+                    <div class="service-badge">Популярно</div>
+                </div>
+                <div class="service-content">
+                    <h3>Сезонная смена шин</h3>
+                    <p>Профессиональная замена летних шин на зимние и наоборот с учетом всех технических требований.</p>
+                    <ul>
+                        <li>Демонтаж и монтаж покрышек</li>
+                        <li>Балансировка колес</li>
+                        <li>Визуальный осмотр шин</li>
+                        <li>Проверка давления</li>
+                    </ul>
+                    <div class="price">от 500 руб.</div>
+                    <a href="#contacts" class="btn" style="margin-top: 1rem;">Записаться</a>
+                </div>
+            </div>
+            <div class="service-card">
+                <div class="service-img">
+                    <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80" alt="Балансировка колес">
+                    <div class="service-badge">Обязательно</div>
+                </div>
+                <div class="service-content">
+                    <h3>Балансировка колес</h3>
+                    <p>Точная балансировка колес на современном оборудовании для обеспечения комфортной езды и увеличения срока службы шин.</p>
+                    <ul>
+                        <li>Компьютерная балансировка</li>
+                        <li>Использование качественных грузов</li>
+                        <li>Проверка на стенде</li>
+                        <li>Гарантия качества</li>
+                    </ul>
+                    <div class="price">от 200 руб.</div>
+                    <a href="#contacts" class="btn" style="margin-top: 1rem;">Записаться</a>
+                </div>
+            </div>
+            <div class="service-card">
+                <div class="service-img">
+                    <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80" alt="Ремонт шин">
+                    <div class="service-badge">Срочно</div>
+                </div>
+                <div class="service-content">
+                    <h3>Ремонт шин</h3>
+                    <p>Качественный ремонт проколов, порезов и других повреждений шин с использованием современных материалов.</p>
+                    <ul>
+                        <li>Ремонт проколов</li>
+                        <li>Устранение порезов</li>
+                        <li>Вулканизация</li>
+                        <li>Герметизация</li>
+                    </ul>
+                    <div class="price">от 300 руб.</div>
+                    <a href="#contacts" class="btn" style="margin-top: 1rem;">Записаться</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tire Brands Section -->
+    <section class="section brands">
+        <div class="section-title">
+            <h2>Работаем с шинами всех марок</h2>
+            <p>Мы обслуживаем шины ведущих производителей</p>
+        </div>
+        <div class="brands-grid">
+            <div class="brand-logo">
+                <img src="https://via.placeholder.com/150x60/FFFFFF/2c3e50?text=Michelin" alt="Michelin">
+            </div>
+            <div class="brand-logo">
+                <img src="https://via.placeholder.com/150x60/FFFFFF/2c3e50?text=Bridgestone" alt="Bridgestone">
+            </div>
+            <div class="brand-logo">
+                <img src="https://via.placeholder.com/150x60/FFFFFF/2c3e50?text=Goodyear" alt="Goodyear">
+            </div>
+            <div class="brand-logo">
+                <img src="https://via.placeholder.com/150x60/FFFFFF/2c3e50?text=Pirelli" alt="Pirelli">
+            </div>
+            <div class="brand-logo">
+                <img src="https://via.placeholder.com/150x60/FFFFFF/2c3e50?text=Continental" alt="Continental">
+            </div>
+            <div class="brand-logo">
+                <img src="https://via.placeholder.com/150x60/FFFFFF/2c3e50?text=Dunlop" alt="Dunlop">
+            </div>
+        </div>
+    </section>
+
+    <!-- Additional Services Section -->
+    <section class="section additional-services">
+        <div class="section-title">
+            <h2>Дополнительные услуги</h2>
+            <p>Полный комплекс услуг для вашего автомобиля</p>
+        </div>
+        <div class="additional-grid">
+            <div class="additional-card">
+                <div class="additional-icon">
+                    <i class="fas fa-warehouse"></i>
+                </div>
+                <h3>Хранение шин</h3>
+                <p>Предоставляем услуги по сезонному хранению шин в специально оборудованных помещениях.</p>
+            </div>
+            <div class="additional-card">
+                <div class="additional-icon">
+                    <i class="fas fa-car-crash"></i>
+                </div>
+                <h3>Ремонт дисков</h3>
+                <p>Восстановление геометрии и внешнего вида литых и штампованных дисков.</p>
+            </div>
+            <div class="additional-card">
+                <div class="additional-icon">
+                    <i class="fas fa-gas-pump"></i>
+                </div>
+                <h3>Азотное наполнение</h3>
+                <p>Наполнение шин азотом для стабильного давления и увеличения срока службы покрышек.</p>
+            </div>
+            <div class="additional-card">
+                <div class="additional-icon">
+                    <i class="fas fa-tachometer-alt"></i>
+                </div>
+                <h3>Развал-схождение</h3>
+                <p>Профессиональная регулировка углов установки колес для оптимальной управляемости.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="cta-content">
+            <h2>Нужна срочная помощь на дороге?</h2>
+            <p>Наш выездной шиномонтаж оперативно приедет и окажет необходимую помощь в любом районе города.</p>
+            <a href="#contacts" class="btn">Вызвать мастера</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contacts">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Контакты</h3>
+                <ul class="contact-info">
+                    <li><i class="fas fa-phone"></i> +7 (999) 987-65-43</li>
+                    <li><i class="fas fa-envelope"></i> tires@avtoyak.ru</li>
+                    <li><i class="fas fa-map-marker-alt"></i> г. Москва, ул. Автомобильная, д. 15</li>
+                </ul>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#"><i class="fab fa-telegram"></i></a>
+                    <a href="#"><i class="fas fa-phone"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Часы работы</h3>
+                <p>Пн-Пт: 08:00 - 22:00</p>
+                <p>Сб-Вс: 09:00 - 20:00</p>
+                <h3 style="margin-top: 2rem;">Выездной шиномонтаж</h3>
+                <p>Круглосуточный выезд по городу</p>
+                <p>+7 (999) 123-45-67</p>
+            </div>
+            <div class="footer-section">
+                <h3>Быстрые ссылки</h3>
+                <ul class="contact-info">
+                    <li><a href="#services" style="color: white; text-decoration: none;">Наши услуги</a></li>
+                    <li><a href="#contacts" style="color: white; text-decoration: none;">Записаться онлайн</a></li>
+                    <li><a href="#" style="color: white; text-decoration: none;">Цены на услуги</a></li>
+                    <li><a href="#" style="color: white; text-decoration: none;">Акции и скидки</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2023 АвтоЯк. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Sticky Header
+        window.addEventListener('scroll', function() {
+            const header = document.getElementById('header');
+            if (window.scrollY > 100) {
+                header.classList.add('sticky');
+            } else {
+                header.classList.remove('sticky');
+            }
+        });
+
+        // Mobile Menu
+        const mobileMenu = document.querySelector('.mobile-menu');
+        const navMenu = document.querySelector('nav ul');
+
+        mobileMenu.addEventListener('click', function() {
+            navMenu.classList.toggle('active');
+        });
+
+        // Animation on Scroll
+        const animatedElements = document.querySelectorAll('.service-card, .additional-card');
+        
+        const animateOnScroll = function() {
+            animatedElements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const elementVisible = 150;
+                
+                if (elementTop < window.innerHeight - elementVisible) {
+                    element.classList.add('animated');
+                }
+            });
+        };
+
+        window.addEventListener('scroll', animateOnScroll);
+        animateOnScroll(); // Initial check
+    </script>
+</body>
+</html>

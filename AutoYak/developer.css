@@ -1,0 +1,170 @@
+/* Разработчик сайта */
+.developer-info {
+  margin-top: 1rem;
+  text-align: left;
+  padding-top: 1rem;
+  /* border-top: 1px solid rgba(255, 255, 255, 0.1); */
+}
+
+.developer-btn {
+  background: transparent;
+  color: rgba(255, 255, 255, 0.7);
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: var(--transition);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  border: 1px solid transparent;
+}
+
+.developer-btn:hover {
+  color: var(--secondary);
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(255, 255, 255, 0.1);
+  transform: translateY(-2px);
+}
+
+.developer-btn i {
+  font-size: 1rem;
+}
+
+/* Модальное окно разработчика */
+.developer-details {
+  margin: 1.5rem 0;
+}
+
+.developer-contact {
+  background: var(--light);
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  border-left: 4px solid var(--accent);
+}
+
+.dark-mode .developer-contact {
+  background: var(--section-bg);
+}
+
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.contact-item:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.contact-item i {
+  color: var(--accent);
+  font-size: 1.2rem;
+  margin-top: 0.2rem;
+  flex-shrink: 0;
+}
+
+.contact-item .contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.contact-item .contact-info strong {
+  color: var(--primary);
+  font-size: 1rem;
+}
+
+.contact-item .contact-info span {
+  color: var(--text);
+  opacity: 0.8;
+  font-size: 0.9rem;
+}
+
+.contact-item .contact-info a {
+  color: var(--accent);
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.contact-item .contact-info a:hover {
+  color: var(--secondary);
+  text-decoration: underline;
+}
+
+.developer-skills h4 {
+  color: var(--primary);
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.1rem;
+}
+
+.developer-skills h4 i {
+  color: var(--accent);
+}
+
+.skills-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.skill-tag {
+  background: var(--light);
+  color: var(--primary);
+  padding: 0.4rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  border: 1px solid var(--border);
+  transition: var(--transition);
+}
+
+.dark-mode .skill-tag {
+  background: var(--section-bg);
+}
+
+.skill-tag:hover {
+  background: var(--accent);
+  color: white;
+  transform: translateY(-2px);
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .developer-btn span {
+    display: none;
+  }
+
+  .developer-btn {
+    padding: 0.5rem;
+    width: 40px;
+    height: 40px;
+    justify-content: center;
+    border-radius: 50%;
+  }
+
+  .contact-item {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .skills-tags {
+    justify-content: center;
+  }
+}
+
+@media (min-width: 768px) {
+  .developer-btn span {
+    display: inline;
+  }
+}

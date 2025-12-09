@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Аренда уютных домов для отдыха на природе в Якутске. Отдых в гармонии с природой с комфортом и заботой об окружающей среде." />
+    <meta name="keywords" content="аренда домов Якутск, отдых на природе, турбаза, дома для отдыха, аренда жилья Якутск" />
+    <meta name="author" content="Doturele" />
+    <meta property="og:title" content="Doturele - Аренда домов для отдыха на природе в Якутске" />
+    <meta property="og:description" content="Отдых в гармонии с природой. Арендуйте уютные дома в живописных уголках Якутска для идеального отдыха." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://doturele.ru" />
+    <meta property="og:image" content="img/logo.jpg" />
+    <link rel="icon" type="image/x-icon" href="img/logo.jpg">
+    <title>Doturele - Аренда домов для отдыха на природе в Якутске</title>
+    <link rel="stylesheet" href="styleOne.css" />
+    <link rel="stylesheet" href="modal.css" />
+    <link rel="stylesheet" href="mapModal.css" />
+  </head>
+  <body>
+    <!-- Фон с несколькими изображениями -->
+    <div class="background">
+      <div class="bg-slide active"></div>
+      <div class="bg-slide"></div>
+      <div class="bg-slide"></div>
+      <div class="bg-slide"></div>
+      <div class="bg-slide"></div>
+      <div class="bg-slide"></div>
+    </div>
+    <div class="overlay"></div>
+    <div class="content">
+      <!-- Шапка -->
+      <header>
+        <div class="logo">DOTU<span>RELE</span></div>
+        <nav>
+          <ul>
+            <li><a href="#home">Главная</a></li>
+            <li><a href="#houses">Дома</a></li>
+            <li><a href="#about">О нас</a></li>
+            <li><a href="#contacts">Контакты</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <!-- Главная секция -->
+      <section id="home">
+        <h1>Отдых в гармонии с природой</h1>
+        <p>
+          Арендуйте уютные дома в самых живописных уголках нашего города для идеального
+          отдыха. Наслаждайтесь природой, чистым воздухом и уединением.
+        </p>
+        <a href="#houses" class="btn">Выбрать дом</a>
+      </section>
+
+      <!-- Секция с домами -->
+
+      <section id="houses">
+        <h2>Наши дома</h2>
+        <div class="houses">
+          <div class="house-card">
+            <div class="house-img">
+              <div class="slide active">
+                <img src="img/House A.PNG" alt="HouseA" />
+              </div>
+              <div class="slide">
+                <img src="img/House A1.PNG" alt="HouseA" />
+              </div>
+            </div>
+
+            <button class="nav-btn prev">❮</button>
+            <button class="nav-btn next">❯</button>
+            <div class="indicators">
+              <div class="slider-controls">
+                <div class="indicator active"></div>
+                <div class="indicator"></div>
+              </div>
+            </div>
+            <div class="house-info">
+              <h3>Дом А</h3>
+              <p>Вместимость: 8 человек</p>
+              <span class="price">5 000 руб/ночь</span>
+              <button class="view-videos-btn" data-modal="videoModal">
+                Смотреть видео обзор
+              </button>
+            </div>
+          </div>
+
+          <div class="house-card">
+            <div class="house-img">
+              <div class="slide active">
+                <img src="img/House B.PNG" alt="HouseB" />
+              </div>
+              <div class="slide">
+                <img src="img/House B1.PNG" alt="HouseB" />
+              </div>
+            </div>
+
+            <button class="nav-btn prev">❮</button>
+            <button class="nav-btn next">❯</button>
+            <div class="indicators">
+              <div class="slider-controls">
+                <div class="indicator active"></div>
+                <div class="indicator"></div>
+              </div>
+            </div>
+            <div class="house-info">
+              <h3>Дом А</h3>
+              <p>Вместимость: 8 человек</p>
+              <span class="price">5 000 руб/ночь</span>
+              <button class="view-videos-btn" data-modal="videoModal2">
+                Смотреть видео обзор
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- О нас -->
+      <section id="about">
+        <h2>О нас</h2>
+        <div class="about-content">
+          <div class="about-text">
+            <p>
+              Мы — две дружные семейные пары, которые однажды решились на большую мечту: создать место для отдыха, где природа и комфорт идут рука об руку. Всё начиналось с нуля — без готовой базы, без большого капитала, но с огромным желанием подарить людям уютный уголок среди красоты родной земли.
+Каждый домик, каждая тропинка и каждая деталь на нашей турбазе сделаны с любовью и заботой. 
+Сегодня ДоТуреЛе — это результат энтузиазма, дружбы и семейного единства. Мы рады встречать гостей как друзей и верим, что каждый уезжает отсюда не только отдохнувшим, но и наполненным новыми силами и яркими впечатлениями.
+            </p>
+            <p>
+              Наша миссия
+Мы создаём пространство, где человек может отдохнуть душой и телом, найти гармонию с природой и почувствовать настоящий комфорт.
+Наша цель — объединять людей, дарить новые впечатления и показывать, что отдых может быть простым, доступным и в то же время по-настоящему уютным.
+Мы верим, что в окружении природы каждый открывает в себе силы для новых свершений, и стараемся сделать так, чтобы каждый гость уезжал от нас с теплыми воспоминаниями и желанием вернуться снова.
+            </p>
+            <p>
+              Мы предлагаем не просто аренду жилья, а уникальный опыт погружения
+              в природу с комфортом и заботой об окружающей среде.
+            </p>
+          </div>
+          <div class="about-video">
+            <video controls poster="img/about-poster.jpg">
+                <source src="img/video/HeadVideoAbout.MOV" type="video/mp4">
+                <source src="img/about/presentation.webm" type="video/webm">
+                Ваш браузер не поддерживает видео.
+            </video>
+            
+        </div>
+      </section>
+
+      <!-- Контакты -->
+      <section id="contacts">
+        <h2>Контакты</h2>
+        <div class="contact-info">
+          <div class="contact-card">
+            <i class="fas fa-phone"></i>
+            <h3>Телефон</h3>
+            <a href="tel:+79641231212" class="contact-button"
+              >+ 7 (964) 123-12-12</a>
+          </div>
+
+          <div class="contact-card">
+            <i class="fab fa-telegram"></i>
+            <h3>Telegram</h3>
+            <a href="https://t.me/79641231212" class="contact-button">+ 7 (964) 123-12-12</a>
+          </div>
+
+          <div class="contact-card">
+            <i class="fas fa-envelope"></i>
+            <h3>Email</h3>
+            <p>info@.ru</p>
+          </div>
+          <div class="contact-card">
+            <i class="fas fa-map-marker-alt"></i>
+            <h3 class="address-btn">
+              Адрес
+              <i
+                class="fas fa-play-circle"
+                style="margin-left: 8px; font-size: 0.8em"
+              ></i>
+            </h3>
+            <p>г. Якутск, Покровский тракт...</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Футер -->
+      <footer>
+        <p>
+          © 2023 Doturele - Аренда домов для отдыха на природе. Все права
+          защищены.
+        </p>
+      </footer>
+    </div>
+
+    <!-- Модальное окно (добавить в конец body) -->
+    <div id="videoModal" class="modal">
+      <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <div class="video-slider">
+          <div class="video-slide active">
+            <video controls>
+              <source src="img/House A/HeadHouseA.MOV" type="video/mp4" />
+              Ваш браузер не поддерживает видео.
+            </video>
+          </div>
+          <div class="video-slide">
+            <video controls>
+              <source src="img/House A/HouseAPart1.MOV" type="video/mp4" />
+              Ваш браузер не поддерживает видео.
+            </video>
+          </div>
+          <!-- Добавьте остальные 4 видео -->
+          <div class="video-slide">
+            <video controls>
+              <source src="img/House A/HouseAPart2.MOV" type="video/mp4" />
+            </video>
+          </div>
+          <div class="video-slide">
+            <video controls>
+              <source src="img/House A/HouseAPart3.MOV" type="video/mp4" />
+            </video>
+          </div>
+          <div class="video-slide">
+            <video controls>
+              <source src="img/House A/HouseAPart4.MOV" type="video/mp4" />
+            </video>
+          </div>
+          <div class="video-slide">
+            <video controls>
+              <source src="img/House A/HouseAPart5.MOV" type="video/mp4" />
+            </video>
+          </div>
+        </div>
+
+        <!-- Навигация для видео-слайдера -->
+        <button class="video-prev">❮</button>
+        <button class="video-next">❯</button>
+
+        <!-- Индикаторы для видео -->
+        <div class="video-indicators">
+          <div class="video-indicator active" data-index="0"></div>
+          <div class="video-indicator" data-index="1"></div>
+          <div class="video-indicator" data-index="2"></div>
+          <div class="video-indicator" data-index="3"></div>
+          <div class="video-indicator" data-index="4"></div>
+          <div class="video-indicator" data-index="5"></div>
+        </div>
+
+        <!-- Счетчик слайдов -->
+        <div class="video-counter">
+          <span class="current-video">1</span> /
+          <span class="total-videos">6</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Второе модальное окно (добавить после первого) -->
+    <div id="videoModal2" class="modal modal-2">
+      <div class="modal-content modal-content-2">
+        <span class="close-modal close-modal-2">&times;</span>
+        <div class="video-slider video-slider-2">
+          <div class="video-slide video-slide-2 active">
+            <video controls>
+              <source src="img/House B/HeadHouseB.MOV" type="video/mp4" />
+              Ваш браузер не поддерживает видео.
+            </video>
+          </div>
+          <div class="video-slide video-slide-2">
+            <video controls>
+              <source src="img/House B/HouseBPart1.MOV" type="video/mp4" />
+              Ваш браузер не поддерживает видео.
+            </video>
+          </div>
+          <!-- Добавляем остальные 7 видео -->
+          <div class="video-slide video-slide-2">
+            <video controls>
+              <source src="img/House B/HouseBPart2.MOV" type="video/mp4" />
+            </video>
+          </div>
+          <div class="video-slide video-slide-2">
+            <video controls>
+              <source src="img/House B/HouseBPart3.MOV" type="video/mp4" />
+            </video>
+          </div>
+          <div class="video-slide video-slide-2">
+            <video controls>
+              <source src="img/House B/HouseBPart4.MOV" type="video/mp4" />
+            </video>
+          </div>
+          <div class="video-slide video-slide-2">
+            <video controls>
+              <source src="img/House B/HouseBPart5.MOV" type="video/mp4" />
+            </video>
+          </div>
+          <div class="video-slide video-slide-2">
+            <video controls>
+              <source src="img/House B/HouseBPart6.MOV" type="video/mp4" />
+            </video>
+          </div>
+          <div class="video-slide video-slide-2">
+            <video controls>
+              <source src="img/House B/HouseBPart7.MOV" type="video/mp4" />
+            </video>
+          </div>
+          <div class="video-slide video-slide-2">
+            <video controls>
+              <source src="img/House B/HouseBPart8.MOV" type="video/mp4" />
+            </video>
+          </div>
+        </div>
+
+        <!-- Навигация для второго видео-слайдера -->
+        <button class="video-prev video-prev-2">❮</button>
+        <button class="video-next video-next-2">❯</button>
+
+        <!-- Индикаторы для второго видео -->
+        <div class="video-indicators video-indicators-2">
+          <div
+            class="video-indicator video-indicator-2 active"
+            data-index="0"
+          ></div>
+          <div class="video-indicator video-indicator-2" data-index="1"></div>
+          <div class="video-indicator video-indicator-2" data-index="2"></div>
+          <div class="video-indicator video-indicator-2" data-index="3"></div>
+          <div class="video-indicator video-indicator-2" data-index="4"></div>
+          <div class="video-indicator video-indicator-2" data-index="5"></div>
+          <div class="video-indicator video-indicator-2" data-index="6"></div>
+          <div class="video-indicator video-indicator-2" data-index="7"></div>
+          <div class="video-indicator video-indicator-2" data-index="8"></div>
+        </div>
+
+        <!-- Счетчик слайдов для второго модального окна -->
+        <div class="video-counter video-counter-2">
+          <span class="current-video current-video-2">1</span> /
+          <span class="total-videos total-videos-2">9</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Третье модальное окно для карты -->
+    <div id="mapModal" class="modal map-modal">
+      <div class="modal-content map-modal-content">
+        <span class="close-modal close-map-modal">&times;</span>
+        <div class="video-container">
+          <div class="video-loader map-video-loader" id="mapVideoLoader">
+            <div class="spinner"></div>
+            <p>Загрузка видео...</p>
+          </div>
+          <video controls autoplay class="map-video" style="display: none">
+            <source src="img/video/MapVideo.MOV" type="video/mp4" />
+            Ваш браузер не поддерживает видео.
+          </video>
+        </div>
+        <div class="map-info">
+          <h3>г. Якутск, Покровский тракт...</h3>
+          
+        </div>
+      </div>
+    </div>
+
+    <script src="index.js"></script>
+    <script src="HousesSlide.js"></script>
+    <script src="modal.js"></script>
+    <script src="mapIndex.js"></script>
+    <script src="aboutvideo.js"></script>
+  </body>
+</html>

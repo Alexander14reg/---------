@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>АвтоЯк - Страхование</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="insurance.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header id="header">
+      <div class="header-container">
+        <a href="index.html" class="logo"
+          ><i class="fas fa-shield-alt"></i> <span class="logo-auto">Авто</span
+          ><span class="logo-yak">Як</span>
+          <span style="font-size: 0.8rem; margin-left: 5px"
+            >Страхование</span
+          ></a
+        >
+        <div class="mobile-menu">
+          <i class="fas fa-bars"></i>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="index.html">Техосмотр</a></li>
+            <li><a href="insurance.html" class="active">Страхование</a></li>
+            <!-- <li><a href="tire-service.html">Шиномонтаж</a></li> -->
+            <li><a href="#contacts">Контакты</a></li>
+          </ul>
+        </nav>
+        <button class="theme-toggle" id="theme-toggle">
+          <i class="fas fa-moon"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <h1>Страхование транспортных средств</h1>
+        <p>
+          Надежная защита для вашего автомобиля. Полный спектр страховых услуг
+          от ведущих компаний с гарантией лучших условий.
+        </p>
+        <a href="#services" class="btn">Выбрать страховку</a>
+      </div>
+    </section>
+
+    <!-- Insurance Services Section -->
+    <section class="section" id="services">
+      <div class="section-title">
+        <h2>Страховые услуги</h2>
+        <p>Комплексное страхование для вашего автомобиля</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card fade-in">
+          <div class="service-img">
+            <img
+              src="img/insurance2.jpg"
+              alt="ОСАГО"
+            />
+          </div>
+          <div class="service-content">
+            <h3>ОСАГО</h3>
+            <p>
+              Обязательное страхование автогражданской ответственности. Защита
+              от финансовых потерь в случае ДТП.
+            </p>
+          </div>
+          <a href="#contacts" class="btn">Оформить</a>
+        </div>
+        <div class="service-card fade-in">
+          <div class="service-img">
+            <img
+              src="img/insurance1.jpg"
+              alt="КАСКО"
+            />
+          </div>
+          <div class="service-content">
+            <h3>КАСКО</h3>
+            <p>
+              Комплексное страхование автомобиля от ущерба, хищения и угона.
+              Полная защита вашего имущества.
+            </p>
+          </div>
+          <a href="#contacts" class="btn">Оформить</a>
+        </div>
+        <div class="service-card fade-in">
+          <div class="service-img">
+            <img
+              src="img/insurance3.jpg"
+              alt="ДСАГО"
+            />
+          </div>
+          <div class="service-content">
+            <h3>ДСАГО</h3>
+            <p>
+              Добровольное страхование автогражданской ответственности.
+              Дополнительная защита сверх лимитов ОСАГО.
+            </p>
+          </div>
+          <a href="#contacts" class="btn">Оформить</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Parallax Section -->
+    <section
+      class="parallax"
+      style="
+        background-image: url('img/insurance-parallax.avif');
+      "
+    >
+      <div class="parallax-content">
+        <h2>Надежная защита</h2>
+        <p>
+          Мы гарантируем профессиональный подход к каждому клиенту и
+          использование современных страховых продуктов для максимальной защиты
+          вашего автомобиля.
+        </p>
+        <a href="#contacts" class="btn">Связаться с нами</a>
+      </div>
+    </section>
+
+    <!-- Insurance Benefits Section -->
+    <section class="section benefits">
+      <div class="section-title">
+        <h2>Почему выбирают нас</h2>
+        <p>Преимущества страхования в "АвтоЯк"</p>
+      </div>
+      <div class="benefits-grid">
+        <div class="benefit-card fade-in">
+          <div class="benefit-icon">
+            <i class="fas fa-shield-alt"></i>
+          </div>
+          <h3>Надежность</h3>
+          <p>
+            Мы сотрудничаем только с проверенными страховыми компаниями,
+            имеющими высокие рейтинги надежности.
+          </p>
+        </div>
+        <div class="benefit-card fade-in">
+          <div class="benefit-icon">
+            <i class="fas fa-hand-holding-usd"></i>
+          </div>
+          <h3>Выгодные условия</h3>
+          <p>
+            Предлагаем оптимальное соотношение цены и качества страховых
+            продуктов для различных категорий клиентов.
+          </p>
+        </div>
+        <div class="benefit-card fade-in">
+          <div class="benefit-icon">
+            <i class="fas fa-headset"></i>
+          </div>
+          <h3>Поддержка 24/7</h3>
+          <p>
+            Оказываем помощь в оформлении документов и урегулировании убытков в
+            любое время суток.
+          </p>
+        </div>
+        <div class="benefit-card fade-in">
+          <div class="benefit-icon">
+            <i class="fas fa-bolt"></i>
+          </div>
+          <h3>Быстрое оформление</h3>
+          <p>
+            Оформление полиса занимает минимальное время благодаря отлаженной
+            системе и электронному документообороту.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contacts">
+      <div class="footer-container">
+        <div class="footer-section">
+          <h3>Контакты</h3>
+          <ul class="contact-info">
+            <li><i class="fas fa-phone"></i> +7 (999) 123-45-67</li>
+            <li><i class="fas fa-envelope"></i> insurance@avtoyak.ru</li>
+            <li>
+              <i class="fas fa-map-marker-alt"></i> г. Якутск, Покровское шоссе
+              5 км., д. 34
+            </li>
+          </ul>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+            <a href="#"><i class="fab fa-telegram"></i></a>
+            <a href="#"><i class="fas fa-envelope"></i></a>
+            <a href="#"><i class="fas fa-phone"></i></a>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h3>Часы работы</h3>
+          <p>Пн-Пт: 09:00 - 17:00</p>
+          <p>Сб: 10:00 - 18:00</p>
+        </div>
+        <div class="footer-section">
+          <h3>Быстрые ссылки</h3>
+          <ul class="contact-info">
+            <li>
+              <a href="#services" style="color: white; text-decoration: none"
+                >Виды страхования</a
+              >
+            </li>
+            <li>
+              <a href="#contacts" style="color: white; text-decoration: none"
+                >Оформить полис</a
+              >
+            </li>
+            <li>
+              <a href="#" style="color: white; text-decoration: none"
+                >Рассчитать стоимость</a
+              >
+            </li>
+            <li>
+              <a href="#" style="color: white; text-decoration: none"
+                >Страховой случай</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="copyright">
+        <p>&copy; 2023 АвтоЯк. Все права защищены.</p>
+      </div>
+    </footer>
+
+    <script>
+      // Theme Toggle
+      const themeToggle = document.getElementById("theme-toggle");
+      const themeIcon = themeToggle.querySelector("i");
+
+      // Check for saved theme preference or default to light mode
+      const currentTheme = localStorage.getItem("theme") || "light";
+      if (currentTheme === "dark") {
+        document.body.classList.add("dark-mode");
+        themeIcon.classList.remove("fa-moon");
+        themeIcon.classList.add("fa-sun");
+      }
+
+      themeToggle.addEventListener("click", function () {
+        document.body.classList.toggle("dark-mode");
+
+        if (document.body.classList.contains("dark-mode")) {
+          localStorage.setItem("theme", "dark");
+          themeIcon.classList.remove("fa-moon");
+          themeIcon.classList.add("fa-sun");
+        } else {
+          localStorage.setItem("theme", "light");
+          themeIcon.classList.remove("fa-sun");
+          themeIcon.classList.add("fa-moon");
+        }
+      });
+
+      // Sticky Header
+      window.addEventListener("scroll", function () {
+        const header = document.getElementById("header");
+        if (window.scrollY > 100) {
+          header.classList.add("sticky");
+        } else {
+          header.classList.remove("sticky");
+        }
+      });
+
+      // Mobile Menu
+      const mobileMenu = document.querySelector(".mobile-menu");
+      const navMenu = document.querySelector("nav ul");
+
+      mobileMenu.addEventListener("click", function () {
+        navMenu.classList.toggle("active");
+      });
+
+      // Fade In Animation on Scroll
+      const fadeElements = document.querySelectorAll(".fade-in");
+
+      const fadeInOnScroll = function () {
+        fadeElements.forEach((element) => {
+          const elementTop = element.getBoundingClientRect().top;
+          const elementVisible = 150;
+
+          if (elementTop < window.innerHeight - elementVisible) {
+            element.classList.add("visible");
+          }
+        });
+      };
+
+      window.addEventListener("scroll", fadeInOnScroll);
+      fadeInOnScroll(); // Initial check
+
+      // Admin Panel Functionality
+      const adminAccess = document.getElementById("admin-access");
+      const adminLoginModal = document.getElementById("admin-login-modal");
+      const adminPanelModal = document.getElementById("admin-panel-modal");
+      const adminLoginBtn = document.getElementById("admin-login-btn");
+      const cancelAdminLogin = document.getElementById("cancel-admin-login");
+      const applyColorsBtn = document.getElementById("apply-colors");
+      const resetColorsBtn = document.getElementById("reset-colors");
+      const closeAdminPanel = document.getElementById("close-admin-panel");
+
+      // Open admin login modal
+      adminAccess.addEventListener("click", function () {
+        adminLoginModal.style.display = "flex";
+      });
+
+      // Close admin login modal
+      cancelAdminLogin.addEventListener("click", function () {
+        adminLoginModal.style.display = "none";
+      });
+
+      // Admin login
+      adminLoginBtn.addEventListener("click", function () {
+        const login = document.getElementById("admin-login").value;
+        const password = document.getElementById("admin-password").value;
+
+        if (login === "АвтоЯкЕгор" && password === "texosmotr14yak") {
+          adminLoginModal.style.display = "none";
+          adminPanelModal.style.display = "flex";
+
+          // Load saved colors if they exist
+          loadSavedColors();
+        } else {
+          alert("Неверный логин или пароль!");
+        }
+      });
+
+      // Close admin panel modal
+      closeAdminPanel.addEventListener("click", function () {
+        adminPanelModal.style.display = "none";
+      });
+
+      // Apply colors
+      applyColorsBtn.addEventListener("click", function () {
+        applyColors();
+        saveColors();
+      });
+
+      // Reset colors to default
+      resetColorsBtn.addEventListener("click", function () {
+        resetColors();
+      });
+
+      // Apply colors function
+      function applyColors() {
+        const root = document.documentElement;
+
+        root.style.setProperty(
+          "--primary",
+          document.getElementById("primary-color").value
+        );
+        root.style.setProperty(
+          "--secondary",
+          document.getElementById("secondary-color").value
+        );
+        root.style.setProperty(
+          "--accent",
+          document.getElementById("accent-color").value
+        );
+        root.style.setProperty(
+          "--light",
+          document.getElementById("light-color").value
+        );
+        root.style.setProperty(
+          "--dark",
+          document.getElementById("dark-color").value
+        );
+        root.style.setProperty(
+          "--text",
+          document.getElementById("text-color").value
+        );
+        root.style.setProperty(
+          "--bg",
+          document.getElementById("bg-color").value
+        );
+        root.style.setProperty(
+          "--card-bg",
+          document.getElementById("card-bg-color").value
+        );
+      }
+
+      // Reset colors function
+      function resetColors() {
+        document.getElementById("primary-color").value = "#2c3e50";
+        document.getElementById("secondary-color").value = "#e74c3c";
+        document.getElementById("accent-color").value = "#3498db";
+        document.getElementById("light-color").value = "#ecf0f1";
+        document.getElementById("dark-color").value = "#2c3e50";
+        document.getElementById("text-color").value = "#333333";
+        document.getElementById("bg-color").value = "#f9f9f9";
+        document.getElementById("card-bg-color").value = "#ffffff";
+
+        applyColors();
+        localStorage.removeItem("insuranceColors");
+      }
+
+      // Save colors to localStorage
+      function saveColors() {
+        const colors = {
+          primary: document.getElementById("primary-color").value,
+          secondary: document.getElementById("secondary-color").value,
+          accent: document.getElementById("accent-color").value,
+          light: document.getElementById("light-color").value,
+          dark: document.getElementById("dark-color").value,
+          text: document.getElementById("text-color").value,
+          bg: document.getElementById("bg-color").value,
+          cardBg: document.getElementById("card-bg-color").value,
+        };
+
+        localStorage.setItem("insuranceColors", JSON.stringify(colors));
+      }
+
+      // Load saved colors from localStorage
+      function loadSavedColors() {
+        const savedColors = localStorage.getItem("insuranceColors");
+
+        if (savedColors) {
+          const colors = JSON.parse(savedColors);
+
+          document.getElementById("primary-color").value = colors.primary;
+          document.getElementById("secondary-color").value = colors.secondary;
+          document.getElementById("accent-color").value = colors.accent;
+          document.getElementById("light-color").value = colors.light;
+          document.getElementById("dark-color").value = colors.dark;
+          document.getElementById("text-color").value = colors.text;
+          document.getElementById("bg-color").value = colors.bg;
+          document.getElementById("card-bg-color").value = colors.cardBg;
+
+          applyColors();
+        }
+      }
+
+      // Close modals when clicking outside
+      window.addEventListener("click", function (event) {
+        if (event.target === adminLoginModal) {
+          adminLoginModal.style.display = "none";
+        }
+        if (event.target === adminPanelModal) {
+          adminPanelModal.style.display = "none";
+        }
+      });
+    </script>
+  </body>
+</html>

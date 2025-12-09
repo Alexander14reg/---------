@@ -1,0 +1,223 @@
+/* Стили для третьего модального окна (карта) */
+.map-modal .map-modal-content {
+    position: relative;
+    margin: 5vh auto;
+    width: 95%;
+    height: 80%;
+    max-width: 600px;
+    background: #000;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    bottom: auto; /* Убираем фиксированное позиционирование */
+}
+
+.map-video-container {
+    position: relative;
+    width: 100%;
+    background: #000;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.map-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain; /* Видео полностью видно */
+    border-radius: 8px;
+}
+
+
+
+/* Прелоадер для карты */
+.map-video-loader {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: #000;
+    border-radius: 8px;
+    z-index: 5;
+}
+
+.map-info {
+    text-align: center;
+    padding: 15px;
+    background: #1a1a1a;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+.map-info h3 {
+    color: #ffffff;
+    margin: 0 0 10px 0;
+    font-size: clamp(18px, 4vw, 22px);
+}
+
+.map-info p {
+    color: #cccccc;
+    margin: 0;
+    font-size: clamp(14px, 3vw, 16px);
+    line-height: 1.4;
+}
+
+/* АДАПТИВНОСТЬ ДЛЯ РАЗНЫХ УСТРОЙСТВ */
+
+/* ПК и ноутбуки (1024px+) */
+@media (min-width: 1024px) {
+    .map-modal .map-modal-content {
+        margin: 10vh auto;
+        max-width: 700px;
+        padding: 25px;
+    }
+    
+    
+}
+
+/* Планшеты (768px - 1023px) */
+@media (min-width: 768px) and (max-width: 1023px) {
+    .map-modal .map-modal-content {
+        margin: 8vh auto;
+        max-width: 650px;
+        padding: 20px;
+    }
+    
+    
+}
+
+/* Мобильные устройства (480px - 767px) */
+@media (min-width: 480px) and (max-width: 767px) {
+    .map-modal .map-modal-content {
+        margin: 5vh auto;
+        padding: 15px;
+        border-radius: 12px;
+    }
+    
+    .contact-card h3 {
+        padding: 10px 16px;
+        font-size: 16px;
+    }
+}
+
+/* Маленькие мобильные (до 479px) */
+@media (max-width: 479px) {
+    .map-modal .map-modal-content {
+        margin: 2vh auto;
+        padding: 10px;
+        border-radius: 10px;
+        width: 98%;
+    }
+    
+    
+    .contact-card h3 {
+        padding: 8px 12px;
+        font-size: 14px;
+        width: 100%;
+        justify-content: center;
+        text-align: center;
+    }
+    
+    .map-info {
+        padding: 10px;
+    }
+    
+    .map-info h3 {
+        font-size: 16px;
+    }
+    
+    .map-info p {
+        font-size: 14px;
+    }
+}
+
+/* Ландшафтная ориентация на мобильных */
+@media (max-height: 600px) and (orientation: landscape) {
+    .map-modal .map-modal-content {
+        margin: 2vh auto;
+        max-width: 90%;
+        padding: 15px;
+    }
+        
+    .map-info {
+        padding: 10px;
+        margin-top: 10px;
+    }
+}
+
+/* Очень высокие экраны */
+@media (min-height: 1200px) {
+    .map-modal .map-modal-content {
+        margin: 15vh auto;
+        max-width: 800px;
+    }
+    
+    .map-video-container {
+        padding-bottom: 45%;
+    }
+}
+
+/* Специальные стили для кнопки закрытия в карте */
+.map-modal .close-modal {
+    position: absolute;
+    top: -45px;
+    right: 0;
+    color: white;
+    font-size: clamp(28px, 6vw, 35px);
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 1001;
+    background: rgba(0, 0, 0, 0.5);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.3s;
+}
+
+.map-modal .close-modal:hover {
+    background: rgba(0, 0, 0, 0.8);
+}
+
+/* Улучшенный спиннер для карты */
+.map-video-loader .spinner {
+    border: 3px solid #f3f3f3;
+    border-top: 3px solid #af6d16;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    animation: spin 1s linear infinite;
+    margin-bottom: 15px;
+}
+
+.map-video-loader p {
+    color: white;
+    font-size: clamp(14px, 3vw, 16px);
+    margin: 0;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Фокус для доступности */
+.contact-card h3:focus {
+    outline: 2px solid #af6d16;
+    outline-offset: 2px;
+}
+
+.map-video:focus {
+    outline: 2px solid #af6d16;
+    outline-offset: 2px;
+}

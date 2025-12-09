@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=5.0"
+    />
+    <title>АвтоЯк - Техосмотр</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="developer.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header id="header">
+      <div class="header-container">
+        <a href="index.html" class="logo">
+          <i class="fas fa-car"></i>
+          <div class="logo-text">
+            <span class="logo-auto">Авто</span>
+            <span class="logo-yak">Як</span>
+          </div>
+        </a>
+
+        <div class="header-right">
+          <nav class="desktop-nav">
+            <ul>
+              <li>
+                <a href="index.html" class="nav-link" data-close-menu
+                  >Техосмотр</a
+                >
+              </li>
+              <li>
+                <a href="insurance.html" class="nav-link" data-close-menu
+                  >Страхование</a
+                >
+              </li>
+              <li>
+                <a href="#contacts" class="nav-link" data-close-menu
+                  >Контакты</a
+                >
+              </li>
+              <li>
+                <a href="#about-video" class="nav-link" data-close-menu
+                  >О нас</a
+                >
+              </li>
+              <li>
+                <a href="#location" class="nav-link" data-close-menu
+                  >Расположение</a
+                >
+              </li>
+            </ul>
+          </nav>
+
+          <div class="header-actions">
+            <button
+              class="theme-toggle"
+              id="theme-toggle"
+              aria-label="Переключить тему"
+            >
+              <i class="fas fa-moon"></i>
+            </button>
+          </div>
+
+          <button class="mobile-menu" aria-label="Открыть меню">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Мобильное меню -->
+      <nav class="mobile-nav">
+        <ul>
+          <li><a href="index.html" class="nav-link">Техосмотр</a></li>
+          <li><a href="insurance.html" class="nav-link">Страхование</a></li>
+          <li><a href="#contacts" class="nav-link">Контакты</a></li>
+          <li><a href="#about-video" class="nav-link">О нас</a></li>
+          <li><a href="#location" class="nav-link">Расположение</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-content container">
+        <h1>Профессиональный техосмотр транспортных средств</h1>
+        <p>
+          Комплексные услуги для вашего автомобиля: технический осмотр легковых,
+          грузовых авто и автобусов. Гарантия качества и доступные цены.
+        </p>
+        <a href="#services" class="btn">Наши услуги</a>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-title">
+          <h2>Технический осмотр</h2>
+          <p>Полный спектр услуг для вашего транспортного средства</p>
+        </div>
+        <div class="services-grid">
+          <div class="service-card fade-in">
+            <div class="service-img">
+              <img src="img/osmotr.jpg" alt="Техосмотр легковых авто" />
+            </div>
+            <div class="service-content">
+              <h3>Техосмотр легковых авто</h3>
+              <p>
+                Полная диагностика и проверка технического состояния легковых
+                автомобилей в соответствии с установленными стандартами.
+              </p>
+              <a href="#schedule" class="btn">Записаться</a>
+            </div>
+          </div>
+          <div class="service-card fade-in">
+            <div class="service-img">
+              <img src="img/osmotr1.jpg" alt="Техосмотр грузовых авто" />
+            </div>
+            <div class="service-content">
+              <h3>Техосмотр грузовых авто</h3>
+              <p>
+                Специализированный техосмотр для грузовых транспортных средств с
+                учетом их специфических требований.
+              </p>
+              <a href="#schedule" class="btn">Записаться</a>
+            </div>
+          </div>
+          <div class="service-card fade-in">
+            <div class="service-img">
+              <img src="img/bus.jpg" alt="Техосмотр автобусов" />
+            </div>
+            <div class="service-content">
+              <h3>Техосмотр автобусов</h3>
+              <p>
+                Комплексная проверка автобусов для обеспечения безопасности
+                пассажирских перевозок.
+              </p>
+              <a href="#schedule" class="btn">Записаться</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Parallax Section -->
+    <section class="parallax">
+      <div class="parallax-content container">
+        <h2>Качество и надежность</h2>
+        <p>
+          Мы гарантируем профессиональный подход к каждому клиенту и
+          использование современного оборудования для диагностики и обслуживания
+          вашего автомобиля.
+        </p>
+        <a href="#contacts" class="btn">Связаться с нами</a>
+      </div>
+
+      <!-- Background slides -->
+      <div class="parallax-slides">
+        <div
+          class="slide active"
+          style="background-image: url('img/images-parallax1.jpg')"
+        ></div>
+        <div
+          class="slide"
+          style="background-image: url('img/parallax1.jpg')"
+        ></div>
+        <div
+          class="slide"
+          style="background-image: url('img/images-parallax3.jpg')"
+        ></div>
+        <div
+          class="slide"
+          style="background-image: url('img/parallax4.jpg')"
+        ></div>
+      </div>
+    </section>
+
+    <!-- Video Section -->
+    <section class="section video-section" id="about-video">
+      <div class="container">
+        <div class="section-title">
+          <h2>О нашей компании</h2>
+          <p>Посмотрите, как мы работаем и почему нам доверяют</p>
+        </div>
+
+        <div class="video-container">
+          <div class="video-wrapper">
+            <div class="video-embed">
+              <iframe
+                src="video/video.mp4"
+                title="Видео о нашей компании АвтоЯк"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen
+                loading="lazy"
+              >
+              </iframe>
+            </div>
+
+            <div class="video-content">
+              <h3>Профессионализм и качество</h3>
+              <p>В этом видео вы увидите:</p>
+              <ul class="video-features">
+                <li>
+                  <i class="fas fa-check-circle"></i> Современное
+                  диагностическое оборудование
+                </li>
+                <li>
+                  <i class="fas fa-check-circle"></i> Квалифицированных
+                  специалистов
+                </li>
+                <li>
+                  <i class="fas fa-check-circle"></i> Процесс технического
+                  осмотра
+                </li>
+                <li>
+                  <i class="fas fa-check-circle"></i> Наши сертификаты и
+                  лицензии
+                </li>
+                <li>
+                  <i class="fas fa-check-circle"></i> Отзывы довольных клиентов
+                </li>
+              </ul>
+              <p class="video-description">
+                Наша компания работает на рынке уже более 10 лет, предоставляя
+                качественные услуги по техническому осмотру транспортных
+                средств. Мы используем только современное оборудование и
+                работаем в соответствии со всеми требованиями законодательства.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="section location-section" id="location">
+      <div class="container">
+        <div class="section-title">
+          <h2>Как нас найти</h2>
+          <p>Мы находимся в удобном месте с просторной парковкой</p>
+        </div>
+
+        <div class="location-container">
+          <div class="map-container">
+            <div class="map-wrapper">
+              <iframe
+                src="https://www.openstreetmap.org/export/embed.html?bbox=129.682,61.975,129.702,61.995&amp;layer=mapnik&amp;marker=61.985944,129.692419"
+                title="Карта расположения АвтоЯк в Якутске"
+                frameborder="0"
+                scrolling="no"
+                loading="lazy"
+                allowfullscreen
+              >
+              </iframe>
+
+              <div class="map-overlay">
+                <a
+                  href="https://www.openstreetmap.org/?mlat=61.985944&mlon=129.692419#map=16/61.985944/129.692419"
+                  target="_blank"
+                  class="map-link"
+                >
+                  <i class="fas fa-external-link-alt"></i>
+                  <span>Открыть на карте</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="location-info">
+            <div class="address-card">
+              <h3><i class="fas fa-map-marker-alt"></i> Наш адрес</h3>
+              <div class="address-details">
+                <p class="address-main">
+                  г. Якутск, Покровское шоссе 5 километр, дом 34
+                </p>
+                <p class="address-note">
+                  Автосервис расположен вдоль Покровского шоссе, с удобным
+                  подъездом и парковкой
+                </p>
+              </div>
+
+              <div class="additional-info">
+                <h4>
+                  <i class="fas fa-info-circle"></i> Дополнительная информация
+                </h4>
+                <div class="info-grid">
+                  <div class="info-item">
+                    <i class="fas fa-hard-hat"></i>
+                    <div class="info-text">
+                      <strong>Технические возможности:</strong> Одновременное
+                      обслуживание до 10 автомобилей
+                    </div>
+                  </div>
+                  <div class="info-item">
+                    <i class="fas fa-truck-pickup"></i>
+                    <div class="info-text">
+                      <strong>Грузовые авто:</strong> Есть подъезд и
+                      оборудование для грузовых автомобилей
+                    </div>
+                  </div>
+                  <div class="info-item">
+                    <i class="fas fa-credit-card"></i>
+                    <div class="info-text">
+                      <strong>Оплата:</strong> Наличные, карты, безналичный
+                      расчет
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section class="section schedule" id="schedule">
+      <div class="container">
+        <div class="section-title">
+          <h2>График работы</h2>
+          <p>Запишитесь на удобное для вас время</p>
+        </div>
+        <div class="schedule-container">
+          <div class="calendar">
+            <div class="calendar-header">
+              <h3>Ноябрь 2023</h3>
+              <div class="calendar-nav">
+                <button id="prev-month" aria-label="Предыдущий месяц">
+                  <i class="fas fa-chevron-left"></i>
+                </button>
+                <button id="next-month" aria-label="Следующий месяц">
+                  <i class="fas fa-chevron-right"></i>
+                </button>
+              </div>
+            </div>
+            <div class="calendar-grid">
+              <!-- Dates will be populated by JavaScript -->
+            </div>
+          </div>
+          <div class="time-slots">
+            <h3>Время приема: 09:00 - 17:00</h3>
+            <div class="time-slots-container" id="time-slots-list">
+              <!-- Time slots will be populated by JavaScript -->
+            </div>
+          </div>
+        </div>
+        <!-- Contact Icons -->
+        <div class="contact-icons">
+          <div class="phone">
+            <a href="tel:+79991234567" class="contact-icon phone">
+              <div class="icon-image">
+                <i class="fas fa-phone"></i>
+              </div>
+              <div class="contact-text">
+                <div class="label">Записаться</div>
+              </div>
+            </a>
+          </div>
+
+          <div class="message">
+            <a
+              href="https://wa.me/79991234567"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-icon whatsapp"
+            >
+              <div class="icon-image">
+                <i class="fab fa-whatsapp"></i>
+              </div>
+              <div class="contact-text">
+                <div class="label">Написать</div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contacts">
+      <div class="container">
+        <div class="footer-container">
+          <div class="footer-section">
+            <h3>Контакты</h3>
+            <ul class="contact-info">
+              <li><i class="fas fa-phone"></i> +7 (999) 123-45-67</li>
+              <li><i class="fas fa-envelope"></i> info@avtoyak.ru</li>
+              <li>
+                <i class="fas fa-map-marker-alt"></i> г. Якутск, Покровское
+                шоссе 5 км., д. 34
+              </li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h3>Мы в соцсетях</h3>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-whatsapp"></i></a>
+              <a href="#"><i class="fab fa-telegram"></i></a>
+              <a href="#"><i class="fas fa-envelope"></i></a>
+              <a href="#"><i class="fas fa-phone"></i></a>
+            </div>
+          </div>
+          <div class="footer-section">
+            <h3>Часы работы</h3>
+            <p>Пн-Пт: 09:00 - 18:00</p>
+            <p>Сб: 10:00 - 16:00</p>
+            <p>Вс: выходной</p>
+          </div>
+        </div>
+
+        <!-- Разработчик сайта -->
+        <div class="developer-info">
+          <button class="developer-btn" id="developer-btn">
+            <i class="fas fa-code"></i>
+            <span>Разработчик сайта</span>
+          </button>
+        </div>
+
+        <div class="copyright">
+          <p>&copy; 2023 АвтоЯк. Все права защищены.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Модальное окно разработчика -->
+    <div class="admin-modal" id="developer-modal">
+      <div class="admin-modal-content">
+        <h3><i class="fas fa-laptop-code"></i> Разработчик сайта</h3>
+        <div class="developer-details">
+          <div class="developer-contact">
+            <div class="contact-item">
+              <i class="fas fa-user"></i>
+              <div class="contact-info">
+                <strong>Игнатьев Александр Вячеславович</strong>
+                <span>Разработчик сайта</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-phone"></i>
+              <div class="contact-info">
+                <strong>Телефон:</strong>
+                <a href="tel:+79659942452">+7 (965) 994-24-52</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <div class="contact-info">
+                <strong>Email:</strong>
+                <a href="mailto:aignatev1@mail.ru">aignatev1@mail.ru</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-briefcase"></i>
+              <div class="contact-info">
+                <strong>Специализация:</strong>
+                <span
+                  >Корпоративные сайты, интернет-магазины, веб-приложения</span
+                >
+              </div>
+            </div>
+          </div>
+          <div class="developer-skills">
+            <h4><i class="fas fa-cogs"></i> Технологии:</h4>
+            <div class="skills-tags">
+              <span class="skill-tag">HTML</span>
+              <span class="skill-tag">CSS</span>
+              <span class="skill-tag">JavaScript</span>
+              <span class="skill-tag">React</span>
+              <span class="skill-tag">Node.js</span>
+              <span class="skill-tag">MySQL</span>
+            </div>
+          </div>
+        </div>
+        <button id="close-developer-modal" class="btn btn-secondary">
+          <i class="fas fa-times"></i> Закрыть
+        </button>
+      </div>
+    </div>
+
+    <!-- Admin Access Button -->
+    <button
+      class="admin-access compact"
+      id="admin-access"
+      aria-label="Панель администратора"
+    >
+      <i class="fas fa-cog"></i>
+      <span class="admin-text">Админ</span>
+    </button>
+
+    <!-- Admin Login Modal -->
+    <div class="admin-modal" id="admin-login-modal">
+      <div class="admin-modal-content">
+        <h3>Вход для администратора</h3>
+        <p>Для доступа к панели управления введите логин и пароль:</p>
+        <div class="form-group">
+          <input type="text" id="admin-login" placeholder="Логин" />
+        </div>
+        <div class="form-group">
+          <input type="password" id="admin-password" placeholder="Пароль" />
+        </div>
+        <button id="admin-login-btn" class="btn">Войти</button>
+        <button id="cancel-admin-login" class="btn btn-secondary">
+          Отмена
+        </button>
+      </div>
+    </div>
+
+    <!-- Admin Panel Modal -->
+    <div class="admin-modal" id="admin-panel-modal">
+      <div class="admin-modal-content">
+        <h3>Панель администратора</h3>
+        <p>Выберите действие:</p>
+
+        <div class="admin-buttons">
+          <button id="edit-schedule-admin" class="btn">Изменить график</button>
+        </div>
+
+        <div class="admin-close">
+          <button id="close-admin-panel" class="btn btn-danger">Закрыть</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal for Schedule Editing -->
+    <div id="schedule-modal" class="admin-modal">
+      <div class="modal-content">
+        <h3>Изменение графика</h3>
+        <p>Для изменения графика введите пароль:</p>
+        <div class="form-group">
+          <input
+            type="password"
+            id="schedule-admin-password"
+            placeholder="Введите пароль"
+          />
+        </div>
+        <div class="form-group">
+          <label>Выберите дату:</label>
+          <input type="date" id="edit-date" />
+        </div>
+        <div class="form-group">
+          <label>Выберите время:</label>
+          <select id="edit-time">
+            <option value="09:00">09:00</option>
+            <option value="10:00">10:00</option>
+            <option value="11:00">11:00</option>
+            <option value="12:00">12:00</option>
+            <option value="13:00">13:00</option>
+            <option value="14:00">14:00</option>
+            <option value="15:00">15:00</option>
+            <option value="16:00">16:00</option>
+            <option value="17:00">17:00</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Статус:</label>
+          <select id="edit-status">
+            <option value="free">Свободно</option>
+            <option value="busy">Занято</option>
+          </select>
+        </div>
+        <button id="save-schedule" class="btn">Сохранить</button>
+        <button id="cancel-edit" class="btn btn-secondary">Отмена</button>
+      </div>
+    </div>
+  </body>
+  <script src="index.js"></script>
+  <script src="developer.js"></script>
+</html>
